@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-lvhwh5.modelstars.cz/sitemap.xml
